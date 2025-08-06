@@ -1,0 +1,6 @@
+{
+  "name": "Gemini Google Search",
+  "description": "A web application that mimics the Google search interface, powered by the Gemini API to provide intelligent, grounded search results.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
